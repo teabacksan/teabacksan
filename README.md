@@ -12,14 +12,19 @@
 | [#5371](https://github.com/storytold/filmcraft/pull/5371) | 대본 탭에서 전체 선택·복사 | +184 / −1 |
 | [#5372](https://github.com/storytold/filmcraft/pull/5372) | 대본을 대본 파일로 내보내기 (`.txt`, `.docx`, `.hwpx`) | +1,115 / −2 |
 | [#5373](https://github.com/storytold/filmcraft/pull/5373) | 23분이 넘는 긴 녹음(강의·인터뷰)도 받아쓰기 | +444 / −35 |
-| [#5502](https://github.com/storytold/filmcraft/pull/5502) | 긴 녹음을 10분 단위로 나눠 받아쓰고, 멈춘 곳부터 이어서 하기 | +1,165 / −49 |
+| [#5502](https://github.com/storytold/filmcraft/pull/5502) | 긴 녹음을 10분 단위로 나눠 받아쓰고, 멈춘 곳부터 이어서 하기 | +1,319 / −58 |
+| [#5526](https://github.com/storytold/filmcraft/pull/5526) | 시작할 때 데모 프로젝트 대신 홈 화면과 빈 프로젝트로 열기 | +108 / −21 |
 
 👉 **내가 낸 PR 전체 보기:** [storytold/filmcraft — PRs by teabacksan](https://github.com/storytold/filmcraft/pulls?q=author%3Ateabacksan)
 
 ### 왜 고쳤나
 - 1시간 42분짜리 한국어 강의를 받아쓰려 했는데, FilmCraft가 "오디오가 없다"는 메시지를 띄우며 멈췄습니다. 원인을 찾아보니 약 23분이 넘는 녹음은 메모리 한계 때문에 처리하지 못하는 문제였습니다.
 - 받아쓴 결과를 복사하거나 문서로 꺼낼 방법이 없었습니다. 그래서 한국에서 많이 쓰는 **한글(.hwpx)** 형식까지 내보낼 수 있게 했습니다.
+- FilmCraft를 켤 때마다 데모 프로젝트가 열려 불편했습니다. 같은 불편을 말한 이슈가 여러 개 있어, 홈 화면과 빈 프로젝트로 시작하도록 고쳤습니다.
+
+### 함께한 논의
+- 공식 배포판에서 음성 받아쓰기(Whisper)를 켜는 논의([#2507](https://github.com/storytold/filmcraft/pull/2507))에 긴 강의를 받아쓰는 실제 사용 사례를 보탰습니다. 2026년 12월, 관리자가 조건부로 공식판 활성화를 승인했습니다.
 
 ---
 
-<sub>English: I contribute fixes to open-source tools I use. Currently improving speech-to-text transcripts in the FilmCraft video editor: long-recording support, resumable transcription, and transcript export (.txt / .docx / .hwpx).</sub>
+<sub>English: I contribute fixes to open-source tools I use. Currently improving speech-to-text transcripts in the FilmCraft video editor: long-recording support, resumable transcription, transcript export (.txt / .docx / .hwpx), and starting on Home instead of the demo project.</sub>

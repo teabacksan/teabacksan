@@ -9,10 +9,10 @@
 
 | PR | 내용 | 규모 |
 |---|---|---|
-| [#5371](https://github.com/storytold/filmcraft/pull/5371) | 대본 탭에서 전체 선택·복사 | +184 / −1 |
-| [#5372](https://github.com/storytold/filmcraft/pull/5372) | 대본을 대본 파일로 내보내기 (`.txt`, `.docx`, `.hwpx`) | +1,115 / −2 |
-| [#5373](https://github.com/storytold/filmcraft/pull/5373) | 23분이 넘는 긴 녹음(강의·인터뷰)도 받아쓰기 | +444 / −35 |
-| [#5502](https://github.com/storytold/filmcraft/pull/5502) | 긴 녹음을 10분 단위로 나눠 받아쓰고, 멈춘 곳부터 이어서 하기 | +1,319 / −58 |
+| [#5371](https://github.com/storytold/filmcraft/pull/5371) | 대본 탭에서 전체 선택·복사 | +216 / −1 |
+| [#5372](https://github.com/storytold/filmcraft/pull/5372) | 대본을 대본 파일로 내보내기 (`.txt`, `.docx`, `.hwpx`) | +1,163 / −2 |
+| [#5373](https://github.com/storytold/filmcraft/pull/5373) | 23분이 넘는 긴 녹음(강의·인터뷰)도 받아쓰기 — 관리자 리뷰 완료, 막는 문제 없음 | +433 / −34 |
+| [#5502](https://github.com/storytold/filmcraft/pull/5502) | 긴 녹음을 메모리에 맞는 크기(최소 10분)로 나눠 받아쓰고, 멈춘 곳부터 이어서 하기 | +1,484 / −63 |
 | [#5526](https://github.com/storytold/filmcraft/pull/5526) | 시작할 때 데모 프로젝트 대신 홈 화면과 빈 프로젝트로 열기 | +108 / −21 |
 
 👉 **내가 낸 PR 전체 보기:** [storytold/filmcraft — PRs by teabacksan](https://github.com/storytold/filmcraft/pulls?q=author%3Ateabacksan)
@@ -24,6 +24,7 @@
 
 ### 함께한 논의
 - 공식 배포판에서 음성 받아쓰기(Whisper)를 켜는 논의([#2507](https://github.com/storytold/filmcraft/pull/2507))에 긴 강의를 받아쓰는 실제 사용 사례를 보탰습니다. 2026년 12월, 관리자가 조건부로 공식판 활성화를 승인했습니다.
+- 화자 구분이 비슷한 목소리를 합치거나 한 사람을 여럿으로 나누는 문제를 이슈로 남겼습니다([#5592](https://github.com/storytold/filmcraft/issues/5592)). 전문 분야라 무리하게 손대지 않고, 이 분야를 아는 분이 이어받을 수 있게 정리했습니다.
 
 ---
 

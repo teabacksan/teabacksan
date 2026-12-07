@@ -15,6 +15,7 @@
 | [#5502](https://github.com/storytold/filmcraft/pull/5502) | 긴 녹음을 메모리에 맞는 크기(최소 10분)로 나눠 받아쓰고, 멈춘 곳부터 이어서 하기 | +1,492 / −38 |
 | [#5526](https://github.com/storytold/filmcraft/pull/5526) | 시작할 때 데모 프로젝트 대신 홈 화면과 빈 프로젝트로 열기 | +108 / −21 |
 | [#5614](https://github.com/storytold/filmcraft/pull/5614) | 대본 탭에 "쉼 지우기" 버튼 (설명서에는 있는데 버튼이 없던 기능) | +31 / −1 |
+| [#5616](https://github.com/storytold/filmcraft/pull/5616) | 시퀀스가 쓰는 항목을 지울 때 먼저 묻고, 원하면 클립도 함께 지우기 (되돌리기 한 번) | +177 / −25 |
 
 ## 🧩 craft-libs 기여 (Craft 앱 공용 라이브러리)
 
@@ -39,7 +40,6 @@ FilmCraft의 음성 받아쓰기 엔진이 여러 Craft 앱이 함께 쓰는 공
 | **화자 수·이름 미리 정하기** | 사용 중 | [#5373](https://github.com/storytold/filmcraft/pull/5373) 합쳐진 뒤 |
 | **긴 녹음 방식 고르기 창** (한 번에 / 나눠서, 조각 크기) | 사용 중 | [#5502](https://github.com/storytold/filmcraft/pull/5502), 진행 표시 [#5573](https://github.com/storytold/filmcraft/pull/5573) |
 | **대본 드래그 선택 중 자동 스크롤**, 빈 곳 클릭으로 선택 해제 | 사용 중 | [#5371](https://github.com/storytold/filmcraft/pull/5371) 합쳐진 뒤 |
-| **프로젝트 항목 지울 때 시퀀스 클립도 함께** (확인 창, 되돌리기 한 번) | PR 준비 중 | — |
 
 <sub>Work in progress, already used in my own build but waiting on other upstream work: speaker labelling from voice frequency features (pitch, formants, voice band, 5.1 centre channel), local transcript translation with English pivot (optional online services, or paste back any translation), original + translation side by side growing into bilingual / .smi / embedded subtitles, vocabulary hints, a 99-language picker, speaker count and names, a long-recording mode dialog, drag auto-scroll in the transcript. **Vote with 👍 for the ones you'd use in [this discussion](https://github.com/teabacksan/teabacksan/discussions/1); it helps me make the case upstream.**</sub>
 

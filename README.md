@@ -50,6 +50,10 @@ FilmCraft의 음성 받아쓰기 엔진이 여러 Craft 앱이 함께 쓰는 공
 
 ## 🗺️ 앞으로의 계획
 
+아래 순서는 지금의 생각입니다. **🗳️ [투표 게시판](https://github.com/teabacksan/teabacksan/discussions/1)에서 필요한 기능에 👍를 누르거나 쓰임새·불편한 점을 남겨 주시면, 그 의견으로 우선순위를 다시 정합니다.** 계획에 없는 아이디어도 환영합니다.
+
+<sub>The order below is my current plan; votes and comments in [the discussion](https://github.com/teabacksan/teabacksan/discussions/1) decide what comes first. Ideas not listed here are welcome.</sub>
+
 | 순서 | 할 일 | 내용 |
 |---|---|---|
 | 1 | **메모리 예상 맞추기 → 조각 크기 PR** | 실제 측정값으로 예상 공식을 고친 뒤, 조각 크기(분·메모리)와 어느 OS에서든 메모리 재기를 원작에 제안합니다. 리눅스를 바탕으로 개발하더라도 대부분의 사용자가 쓰는 Windows에서 같은 정확도를 누리게끔 노력하고 있습니다. |

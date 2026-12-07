@@ -17,6 +17,7 @@
 | [#5614](https://github.com/storytold/filmcraft/pull/5614) | 대본 탭에 "쉼 지우기" 버튼 (설명서에는 있는데 버튼이 없던 기능) | +31 / −1 |
 | [#5616](https://github.com/storytold/filmcraft/pull/5616) | 시퀀스가 쓰는 항목을 지울 때 먼저 묻고, 원하면 클립도 함께 지우기 (되돌리기 한 번) | +177 / −25 |
 | [#5620](https://github.com/storytold/filmcraft/pull/5620) | 타임라인에 영상을 끌어 넣을 때: 트랙 머리 위에 놓으면 맨 앞으로, 가장자리에서 자동 스크롤, "덮어쓰기 (Ctrl: 삽입)" 안내 | +136 / −4 |
+| [#5624](https://github.com/storytold/filmcraft/pull/5624) | 설정 하나를 바꿀 때마다 하드웨어 디코딩이 다시 켜지던 문제 (가끔 실패하던 시험의 원인) | +19 / −1 |
 
 ## 🧩 craft-libs 기여 (Craft 앱 공용 라이브러리)
 
@@ -24,7 +25,7 @@ FilmCraft의 음성 받아쓰기 엔진이 여러 Craft 앱이 함께 쓰는 공
 
 | PR | 내용 | 규모 |
 |---|---|---|
-| [craft-libs#6568](https://github.com/storytold/craft-libs/pull/6568) | 긴 녹음의 큰 버퍼가 메모리에 안 들어가도 프로그램이 죽지 않고 오류로 끝나게 하기 — 관리자 리뷰 반영 | +96 / −33 |
+| [craft-libs#6568](https://github.com/storytold/craft-libs/pull/6568) | 긴 녹음의 큰 버퍼가 메모리에 안 들어가도 프로그램이 죽지 않고 오류로 끝나게 하기 — 관리자 리뷰 3건 반영 | +96 / −33 |
 
 ## 🛠 만들고 있는 것 — 의견을 기다립니다
 
@@ -39,8 +40,11 @@ FilmCraft의 음성 받아쓰기 엔진이 여러 Craft 앱이 함께 쓰는 공
 | **용어 힌트** — 이름·전문 용어를 적어 두면 그 철자로 받아쓰기, 분야별 저장 | 사용 중 | FilmCraft가 `craft-asr` 엔진으로 옮겨 가는 것 ([craft-libs#6164](https://github.com/storytold/craft-libs/issues/6164)) |
 | **받아쓰기 언어 고르기** — 99개 언어를 자주 쓰는 순서로, 각 언어 고유 이름과 함께 | 사용 중 | 공식판 받아쓰기 창([#5555](https://github.com/storytold/filmcraft/pull/5555)) |
 | **화자 수·이름 미리 정하기** | 사용 중 | [#5373](https://github.com/storytold/filmcraft/pull/5373) 합쳐진 뒤 |
-| **긴 녹음 방식 고르기 창** (한 번에 / 나눠서, 조각 크기) | 사용 중 | [#5502](https://github.com/storytold/filmcraft/pull/5502), 진행 표시 [#5573](https://github.com/storytold/filmcraft/pull/5573) |
+| **긴 녹음 방식 고르기 창** (한 번에 / 나눠서), **조각 크기를 분 단위나 메모리 크기로** 고르기 — 컴퓨터가 감당하는 한 조각을 크게 잡아 경계를 줄이면 대본이 더 정확해집니다 | 사용 중 | [#5502](https://github.com/storytold/filmcraft/pull/5502), 진행 표시 [#5573](https://github.com/storytold/filmcraft/pull/5573) |
 | **대본 드래그 선택 중 자동 스크롤**, 빈 곳 클릭으로 선택 해제 | 사용 중 | [#5371](https://github.com/storytold/filmcraft/pull/5371) 합쳐진 뒤 |
+| **어느 OS에서든 메모리 재기** — Windows·macOS·Linux 모두 남은 메모리와 실제 사용량을 재서 조각 크기를 정하고, 예상과 실제를 기록해 맞춰 갑니다 (재 보니 예상의 두 배 넘게 쓰고 있었습니다) | 사용 중, 보정 시험 중 | [#5502](https://github.com/storytold/filmcraft/pull/5502) 위에 제안 예정 |
+| **여러 영상을 한 번에: 파일마다 대본** — 시퀀스에 올린 영상마다 따로 대본을 만들고, 원하면 끝나는 대로 txt·docx·hwpx로 바로 내보내기(파일 이름 규칙·폴더 지정). 앞 영상이 끝나면 바로 저장해서 뒤에서 문제가 생겨도 앞의 대본은 남습니다 | 사용 중 | [#5372](https://github.com/storytold/filmcraft/pull/5372) 합쳐진 뒤 |
+| **대본에 영상 파일 이름 표시**, **타임라인에서 고른 부분으로 대본 이동**, **타임라인 위 마우스 자리의 시간 표시** | 사용 중 / 다듬는 중 | — |
 
 <sub>Work in progress, already used in my own build but waiting on other upstream work: speaker labelling from voice frequency features (pitch, formants, voice band, 5.1 centre channel), local transcript translation with English pivot (optional online services, or paste back any translation), original + translation side by side growing into bilingual / .smi / embedded subtitles, vocabulary hints, a 99-language picker, speaker count and names, a long-recording mode dialog, drag auto-scroll in the transcript. **Vote with 👍 for the ones you'd use in [this discussion](https://github.com/teabacksan/teabacksan/discussions/1); it helps me make the case upstream.**</sub>
 

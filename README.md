@@ -16,6 +16,7 @@
 | [#5526](https://github.com/storytold/filmcraft/pull/5526) | 시작할 때 데모 프로젝트 대신 홈 화면과 빈 프로젝트로 열기 | +108 / −21 |
 | [#5614](https://github.com/storytold/filmcraft/pull/5614) | 대본 탭에 "쉼 지우기" 버튼 (설명서에는 있는데 버튼이 없던 기능) | +31 / −1 |
 | [#5616](https://github.com/storytold/filmcraft/pull/5616) | 시퀀스가 쓰는 항목을 지울 때 먼저 묻고, 원하면 클립도 함께 지우기 (되돌리기 한 번) | +177 / −25 |
+| [#5620](https://github.com/storytold/filmcraft/pull/5620) | 타임라인에 영상을 끌어 넣을 때: 트랙 머리 위에 놓으면 맨 앞으로, 가장자리에서 자동 스크롤, "덮어쓰기 (Ctrl: 삽입)" 안내 | +136 / −4 |
 
 ## 🧩 craft-libs 기여 (Craft 앱 공용 라이브러리)
 

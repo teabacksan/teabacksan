@@ -9,11 +9,19 @@
 
 | PR | 내용 | 규모 |
 |---|---|---|
-| [#5371](https://github.com/storytold/filmcraft/pull/5371) | 대본 탭에서 전체 선택·복사 | +216 / −1 |
-| [#5372](https://github.com/storytold/filmcraft/pull/5372) | 대본을 대본 파일로 내보내기 (`.txt`, `.docx`, `.hwpx`) | +1,163 / −2 |
-| [#5373](https://github.com/storytold/filmcraft/pull/5373) | 23분이 넘는 긴 녹음(강의·인터뷰)도 받아쓰기 — 관리자 리뷰 완료, 막는 문제 없음 | +433 / −34 |
-| [#5502](https://github.com/storytold/filmcraft/pull/5502) | 긴 녹음을 메모리에 맞는 크기(최소 10분)로 나눠 받아쓰고, 멈춘 곳부터 이어서 하기 | +1,484 / −63 |
+| [#5371](https://github.com/storytold/filmcraft/pull/5371) | 대본 탭에서 전체 선택·복사 | +226 / −1 |
+| [#5372](https://github.com/storytold/filmcraft/pull/5372) | 대본을 대본 파일로 내보내기 (`.txt`, `.docx`, `.hwpx`) | +1,173 / −2 |
+| [#5373](https://github.com/storytold/filmcraft/pull/5373) | 23분이 넘는 긴 녹음(강의·인터뷰)도 받아쓰기 — 관리자 리뷰 완료, 막는 문제 없음 | +378 / −14 |
+| [#5502](https://github.com/storytold/filmcraft/pull/5502) | 긴 녹음을 메모리에 맞는 크기(최소 10분)로 나눠 받아쓰고, 멈춘 곳부터 이어서 하기 | +1,492 / −38 |
 | [#5526](https://github.com/storytold/filmcraft/pull/5526) | 시작할 때 데모 프로젝트 대신 홈 화면과 빈 프로젝트로 열기 | +108 / −21 |
+
+## 🧩 craft-libs 기여 (Craft 앱 공용 라이브러리)
+
+FilmCraft의 음성 받아쓰기 엔진이 여러 Craft 앱이 함께 쓰는 공용 라이브러리 `craft-asr`로 옮겨 가면서, 긴 녹음 작업 중 엔진 쪽 개선을 그곳에 따로 제안했습니다.
+
+| PR | 내용 | 규모 |
+|---|---|---|
+| [craft-libs#6568](https://github.com/storytold/craft-libs/pull/6568) | 긴 녹음의 큰 버퍼가 메모리에 안 들어가도 프로그램이 죽지 않고 오류로 끝나게 하기 | +70 / −25 |
 
 👉 **내가 낸 PR 전체 보기:** [storytold/filmcraft — PRs by teabacksan](https://github.com/storytold/filmcraft/pulls?q=author%3Ateabacksan)
 
@@ -28,4 +36,4 @@
 
 ---
 
-<sub>English: I contribute fixes to open-source tools I use. Currently improving speech-to-text transcripts in the FilmCraft video editor: long-recording support, resumable transcription, transcript export (.txt / .docx / .hwpx), and starting on Home instead of the demo project.</sub>
+<sub>English: I contribute fixes to open-source tools I use. Currently improving speech-to-text transcripts in the FilmCraft video editor: long-recording support, resumable transcription, transcript export (.txt / .docx / .hwpx), and starting on Home instead of the demo project. Speech-engine improvements now go to the shared `craft-asr` library in craft-libs.</sub>

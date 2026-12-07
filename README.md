@@ -27,7 +27,7 @@ FilmCraft의 음성 받아쓰기 엔진이 여러 Craft 앱이 함께 쓰는 공
 ## 🛠 만들고 있는 것 — 의견을 기다립니다
 
 제 컴퓨터의 FilmCraft에서는 이미 쓰고 있지만, 원작의 다른 작업이 먼저 들어가야 하거나 아직 다듬는 중이라 PR로 못 낸 기능들입니다.
-**필요하신 기능이 있으면 연결된 이슈에 👍를 누르거나 댓글로 쓰임새를 알려 주세요.** 원작에 제안할 때 근거가 되고, 우선순위를 정하는 데 씁니다.
+🗳️ **[투표 게시판에서 쓰고 싶은 기능에 👍를 눌러 주세요](https://github.com/teabacksan/teabacksan/discussions/1)** — 어디에 쓰실지 답글로 남겨 주시면 더 좋습니다. 원작에 제안할 때 근거가 되고, 무엇부터 할지 정하는 데 씁니다.
 
 | 기능 | 지금 상태 | 기다리는 것 / 의견 주실 곳 |
 |---|---|---|
@@ -41,7 +41,7 @@ FilmCraft의 음성 받아쓰기 엔진이 여러 Craft 앱이 함께 쓰는 공
 | **대본 드래그 선택 중 자동 스크롤**, 빈 곳 클릭으로 선택 해제 | 사용 중 | [#5371](https://github.com/storytold/filmcraft/pull/5371) 합쳐진 뒤 |
 | **프로젝트 항목 지울 때 시퀀스 클립도 함께** (확인 창, 되돌리기 한 번) | PR 준비 중 | — |
 
-<sub>Work in progress, already used in my own build but waiting on other upstream work: speaker labelling from voice frequency features (pitch, formants, voice band, 5.1 centre channel), local transcript translation with English pivot (optional online services, or paste back any translation), original + translation side by side growing into bilingual / .smi / embedded subtitles, vocabulary hints, a 99-language picker, speaker count and names, a long-recording mode dialog, drag auto-scroll in the transcript. **If you need one of these, a 👍 or a comment on the linked issue helps me make the case upstream.**</sub>
+<sub>Work in progress, already used in my own build but waiting on other upstream work: speaker labelling from voice frequency features (pitch, formants, voice band, 5.1 centre channel), local transcript translation with English pivot (optional online services, or paste back any translation), original + translation side by side growing into bilingual / .smi / embedded subtitles, vocabulary hints, a 99-language picker, speaker count and names, a long-recording mode dialog, drag auto-scroll in the transcript. **Vote with 👍 for the ones you'd use in [this discussion](https://github.com/teabacksan/teabacksan/discussions/1); it helps me make the case upstream.**</sub>
 
 👉 **내가 낸 PR 전체 보기:** [storytold/filmcraft — PRs by teabacksan](https://github.com/storytold/filmcraft/pulls?q=author%3Ateabacksan)
 

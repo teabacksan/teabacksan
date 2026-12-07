@@ -44,9 +44,20 @@ FilmCraft의 음성 받아쓰기 엔진이 여러 Craft 앱이 함께 쓰는 공
 | **대본 드래그 선택 중 자동 스크롤**, 빈 곳 클릭으로 선택 해제 | 사용 중 | [#5371](https://github.com/storytold/filmcraft/pull/5371) 합쳐진 뒤 |
 | **어느 OS에서든 메모리 재기** — Windows·macOS·Linux 모두 남은 메모리와 실제 사용량을 재서 조각 크기를 정하고, 예상과 실제를 기록해 맞춰 갑니다 (재 보니 예상의 두 배 넘게 쓰고 있었습니다) | 사용 중, 보정 시험 중 | [#5502](https://github.com/storytold/filmcraft/pull/5502) 위에 제안 예정 |
 | **여러 영상을 한 번에: 파일마다 대본** — 시퀀스에 올린 영상마다 따로 대본을 만들고, 원하면 끝나는 대로 txt·docx·hwpx로 바로 내보내기(파일 이름 규칙·폴더 지정). 앞 영상이 끝나면 바로 저장해서 뒤에서 문제가 생겨도 앞의 대본은 남습니다 | 사용 중 | [#5372](https://github.com/storytold/filmcraft/pull/5372) 합쳐진 뒤 |
-| **대본에 영상 파일 이름 표시**, **타임라인에서 고른 부분으로 대본 이동**, **타임라인 위 마우스 자리의 시간 표시** | 사용 중 / 다듬는 중 | — |
+| **대본에 영상 파일 이름 표시** — 여러 영상을 한 시퀀스에서 받아쓰면 영상이 바뀌는 곳마다 파일 이름으로 구분 | 사용 중 | — |
 
 <sub>Work in progress, already used in my own build but waiting on other upstream work: speaker labelling from voice frequency features (pitch, formants, voice band, 5.1 centre channel), local transcript translation with English pivot (optional online services, or paste back any translation), original + translation side by side growing into bilingual / .smi / embedded subtitles, vocabulary hints, a 99-language picker, speaker count and names, a long-recording mode dialog, drag auto-scroll in the transcript. **Vote with 👍 for the ones you'd use in [this discussion](https://github.com/teabacksan/teabacksan/discussions/1); it helps me make the case upstream.**</sub>
+
+## 🗺️ 앞으로의 계획
+
+| 순서 | 할 일 | 내용 |
+|---|---|---|
+| 1 | **메모리 예상 맞추기 → 조각 크기 PR** | 실제 측정값으로 예상 공식을 고친 뒤, 조각 크기(분·메모리)와 어느 OS에서든 메모리 재기를 원작에 제안합니다. 리눅스를 바탕으로 개발하더라도 대부분의 사용자가 쓰는 Windows에서 같은 정확도를 누리게끔 노력하고 있습니다. |
+| 2 | **타임라인 ↔ 대본 연결** | 타임라인에서 클립을 고르거나 재생 위치를 옮기면 대본이 그 부분으로 이동하고, 타임라인 위에 마우스를 올리거나 누르면 그 자리의 시간(시:분:초)이 커서 옆에 보이게 합니다. 다듬은 뒤 원작에 제안합니다. |
+| 3 | **화자 구분 정확도** | 목소리의 주파수 특징으로 등장인물이 많은 영상도 더 잘 구분하게끔 시험 중입니다([#5592](https://github.com/storytold/filmcraft/issues/5592)). 측정값이 나오면 공유하고 의견을 구합니다. |
+| 4 | **여러 영상 받아쓰기 안정성** | 긴 강의 여러 개를 받아쓰다 드물게 꺼지는 원인을 찾고 있습니다. 끝난 영상은 바로 저장되게 해 두었습니다. |
+| 5 | **번역 제안** | 내 컴퓨터 번역(영어를 거치는 번역 포함)을 Craft 공용 AI 층에 제안하고, 원문·번역 함께 보기와 자막(두 줄 자막, `.smi`, 영상 안 자막 트랙)으로 넓혀 갑니다. |
+| 6 | **용어 힌트·파일마다 대본** | 음성 엔진(`craft-asr`) 쪽과 FilmCraft 쪽으로 나눠, 앞선 PR이 합쳐지는 대로 차례로 제안합니다. |
 
 👉 **내가 낸 PR 전체 보기:** [storytold/filmcraft — PRs by teabacksan](https://github.com/storytold/filmcraft/pulls?q=author%3Ateabacksan)
 

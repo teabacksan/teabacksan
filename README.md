@@ -16,6 +16,7 @@
 | [#5526](https://github.com/storytold/filmcraft/pull/5526) | 시작할 때 데모 프로젝트 대신 홈 화면으로 열기. 관리자가 [#5744](https://github.com/storytold/filmcraft/pull/5744)에 제 코드와 시험을 담아 합쳤습니다(공로 표시) | +108 / −21 |
 | [#5372](https://github.com/storytold/filmcraft/pull/5372) | 대본을 대본 파일로 내보내기 (`.txt`, `.docx`, `.hwpx`) — 관리자가 이어받아 [#5957](https://github.com/storytold/filmcraft/pull/5957)으로 합쳤습니다(제 커밋 그대로) | +1,259 / −7 |
 | [#5614](https://github.com/storytold/filmcraft/pull/5614) | 대본 탭에 "쉼 지우기" 버튼 (설명서에는 있는데 버튼이 없던 기능) | +67 / −2 |
+| [#5966](https://github.com/storytold/filmcraft/pull/5966) | 시퀀스에서 미디어가 없는 곳을 골라도 열린 시퀀스를 받아쓰기 | +40 / −16 |
 
 ### 🔄 검토 중인 PR
 
@@ -27,7 +28,6 @@
 | [#5624](https://github.com/storytold/filmcraft/pull/5624) | 설정 하나를 바꿀 때마다 하드웨어 디코딩이 다시 켜지던 문제 (가끔 실패하던 시험의 원인) | +150 / −6 |
 | [#5848](https://github.com/storytold/filmcraft/pull/5848) | Windows·macOS에서도 남은 메모리를 재서 긴 녹음을 크게 나눠 받아쓰기 — 경계가 줄어 대본이 더 정확해집니다 (40분 강의: 5조각 → 1조각) | +21 / −13 |
 | [#5954](https://github.com/storytold/filmcraft/pull/5954) | 긴 녹음을 한 번에 할지 나눠서 할지 고르는 창 | +299 / −4 |
-| [#5966](https://github.com/storytold/filmcraft/pull/5966) | 시퀀스에서 미디어가 없는 곳을 골라도 열린 시퀀스를 받아쓰기 | +40 / −16 |
 | [#5997](https://github.com/storytold/filmcraft/pull/5997) | 한국어 Windows에서 글꼴 때문에 실패하던 화면 시험 12개 고치기 | +38 / −5 |
 | [craft-i18n#736](https://github.com/storytold/craft-i18n/pull/736) | 한국어 번역: Transcription을 "받아쓰기"로 통일 | +16 / −16 |
 

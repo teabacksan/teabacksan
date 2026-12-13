@@ -65,7 +65,7 @@ FilmCraft의 음성 받아쓰기 엔진이 여러 Craft 앱이 함께 쓰는 공
 | **대본 번역** — 내 컴퓨터에서 번역(직접 번역 모델이 없으면 영어를 거쳐 번역), 원하면 온라인 번역, 아무 번역기 결과나 붙여넣기 | 한→일·한→영·일→한·영→한 실제 영상으로 시험 중 | Craft 공용 AI 층에 제안함([craft-ai-integrations#230](https://github.com/storytold/craft-ai-integrations/issues/230)) |
 | **원문과 번역 함께 보기 → 자막으로** — 두 줄 자막, `.smi`, 영상 안 자막 트랙 | 설계 중 | 번역이 들어간 뒤. 누구든 이어받으셔도 좋습니다 |
 | **용어 힌트** — 이름·전문 용어를 적어 두면 그 철자로 받아쓰기, 분야별 저장 | 사용 중 | FilmCraft가 `craft-asr` 엔진으로 옮겨 가는 것 ([craft-libs#6164](https://github.com/storytold/craft-libs/issues/6164)) |
-| **받아쓰기 언어 고르기** — 99개 언어를 자주 쓰는 순서로, 각 언어 고유 이름과 함께 | 사용 중 | 공식판 받아쓰기 창([#5555](https://github.com/storytold/filmcraft/pull/5555)) |
+| **받아쓰기 언어 고르기** — 99개 언어를 자주 쓰는 순서로, 각 언어 고유 이름과 함께 | 사용 중 | 공식판 받아쓰기 창([#5555](https://github.com/storytold/filmcraft/pull/5555))이 12/10 합쳐져, 그 창에 맞춰 다듬는 중 |
 | **화자 수·이름 미리 정하기** | 사용 중 | [#5373](https://github.com/storytold/filmcraft/pull/5373)이 합쳐져 정리해 제안할 차례 |
 | **긴 녹음 방식 고르기 창** (한 번에 / 나눠서), **조각 크기를 분 단위나 메모리 크기로** 고르기 — 컴퓨터가 감당하는 한 조각을 크게 잡아 경계를 줄이면 대본이 더 정확해집니다 | 방식 고르기 창은 [#5954](https://github.com/storytold/filmcraft/pull/5954)로 제안함, 조각 크기 고르기는 사용 중 | #5954 검토 뒤 조각 크기 고르기 제안, 진행 표시 [#5573](https://github.com/storytold/filmcraft/pull/5573) |
 | **대본 드래그 선택 중 자동 스크롤**, 빈 곳 클릭으로 선택 해제 | 사용 중 | [#5371](https://github.com/storytold/filmcraft/pull/5371) 합쳐진 뒤 |

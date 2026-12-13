@@ -42,6 +42,18 @@ FilmCraft의 음성 받아쓰기 엔진이 여러 Craft 앱이 함께 쓰는 공
 
 - 이슈 [craft-libs#7795](https://github.com/storytold/craft-libs/issues/7795): 긴 침묵 뒤의 문장이 30초 구간째 "말 없음"으로 버려져 받아쓰기에서 빠지는 문제를 보고했습니다.
 
+## 🤖 Orca 기여 (AI 에이전트 협업 도구)
+
+[Orca](https://github.com/stablyai/orca)는 Claude Code·Codex 같은 AI 에이전트 여러 개를 내 구독으로 함께 돌리는 도구입니다(데스크톱·휴대폰·원격).
+저는 에이전트들이 위험한 일(지침 변경, 메일 발송, 작업 폴더 밖 파일 삭제 등)을 하기 전에 비밀번호로 저에게 확인받게 해 두었는데, 이 방식을 Orca 기능으로 넣자는 의견을 냈습니다.
+
+| 글 | 내용 | 상태 |
+|---|---|---|
+| [orca#62926](https://github.com/stablyai/orca/issues/62926) (댓글) | 에이전트가 비밀번호 값은 받지 않고 **맞았는지만** 아는 "확인 전용" 요청을 제안했습니다. 지금 Orca 터미널에 가려진 입력창을 띄워 휴대폰으로 입력하며 쓰는 실제 사례와, 오타를 생각해 3번까지 다시 입력하게 하자는 의견을 보탰습니다 | ✅ 의견 반영됨 |
+| [orca#62927](https://github.com/stablyai/orca/pull/62927) | 위 의견을 담은 radut 님의 PR — `orca secret request --verify`: 데스크톱·휴대폰 카드에서 입력하고, 에이전트는 `matched` / `mismatched (tries: n)` / `declined` / `expired` 결과만 받습니다 | 🔄 검토 중 |
+
+<sub>Orca: in [orca#62926](https://github.com/stablyai/orca/issues/62926) I proposed a verify-only secret request (the agent learns only whether a passphrase matched, never the value), shared how I run it today from a masked prompt in an Orca terminal on my phone, and suggested up to 3 tries per request. It is built into [orca#62927](https://github.com/stablyai/orca/pull/62927) (in review).</sub>
+
 ## 🛠 만들고 있는 것 — 의견을 기다립니다
 
 제 컴퓨터의 FilmCraft에서는 이미 쓰고 있지만, 원작의 다른 작업이 먼저 들어가야 하거나 아직 다듬는 중이라 PR로 못 낸 기능들입니다.

@@ -17,7 +17,7 @@
 | [#5372](https://github.com/storytold/filmcraft/pull/5372) | 대본을 대본 파일로 내보내기 (`.txt`, `.docx`, `.hwpx`) — 관리자가 이어받아 [#5957](https://github.com/storytold/filmcraft/pull/5957)으로 합쳤습니다(제 커밋 그대로) | +1,259 / −7 |
 | [#5614](https://github.com/storytold/filmcraft/pull/5614) | 대본 탭에 "쉼 지우기" 버튼 (설명서에는 있는데 버튼이 없던 기능) | +67 / −2 |
 | [#5966](https://github.com/storytold/filmcraft/pull/5966) | 시퀀스에서 미디어가 없는 곳을 골라도 열린 시퀀스를 받아쓰기 | +40 / −16 |
-$L
+| [#5997](https://github.com/storytold/filmcraft/pull/5997) | 한국어 Windows에서 글꼴 때문에 실패하던 화면 시험 12개 고치기 | +38 / −5 |
 
 ### 🔄 검토 중인 PR
 

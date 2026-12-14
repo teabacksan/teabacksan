@@ -23,7 +23,7 @@
 
 | PR | 내용 | 규모 |
 |---|---|---|
-| [#5371](https://github.com/storytold/filmcraft/pull/5371) | 대본 탭에서 전체 선택·복사, 오른쪽 클릭한 단어 선택 | +250 / −0 |
+| [#5371](https://github.com/storytold/filmcraft/pull/5371) | 대본 탭에서 전체 선택·복사, 오른쪽 클릭한 단어 선택 | +316 / −0 |
 | [#5616](https://github.com/storytold/filmcraft/pull/5616) | 시퀀스가 쓰는 항목을 지울 때 먼저 묻고, 원하면 클립도 함께 지우기 (되돌리기 한 번) | +372 / −21 |
 | [#5620](https://github.com/storytold/filmcraft/pull/5620) | 타임라인에 영상을 끌어 넣을 때: 트랙 머리 위에 놓으면 맨 앞으로, 가장자리에서 자동 스크롤, "덮어쓰기 (Ctrl: 삽입)" 안내 | +333 / −20 |
 | [#5624](https://github.com/storytold/filmcraft/pull/5624) | 설정 하나를 바꿀 때마다 하드웨어 디코딩이 다시 켜지던 문제 (가끔 실패하던 시험의 원인) | +150 / −6 |
@@ -70,10 +70,11 @@ FilmCraft의 음성 받아쓰기 엔진이 여러 Craft 앱이 함께 쓰는 공
 | **긴 녹음 방식 고르기 창** (한 번에 / 나눠서), **조각 크기를 분 단위나 메모리 크기로** 고르기 — 컴퓨터가 감당하는 한 조각을 크게 잡아 경계를 줄이면 대본이 더 정확해집니다 | 방식 고르기 창은 [#5954](https://github.com/storytold/filmcraft/pull/5954)로 제안함, 조각 크기 고르기는 사용 중 | #5954 검토 뒤 조각 크기 고르기 제안, 진행 표시 [#5573](https://github.com/storytold/filmcraft/pull/5573) |
 | **대본 드래그 선택 중 자동 스크롤**, 빈 곳 클릭으로 선택 해제 | 사용 중 | [#5371](https://github.com/storytold/filmcraft/pull/5371) 합쳐진 뒤 |
 | **어느 OS에서든 메모리 재기** — Windows·macOS·Linux 모두 남은 메모리와 실제 사용량을 재서 조각 크기를 정하고, 예상과 실제를 기록해 맞춰 갑니다 (같은 작업에서 받아쓰기 직전과 최고 사용량을 재 보니, 늘어난 양은 예상보다 약 9% 많았습니다) | 남은 메모리 재기는 [#5848](https://github.com/storytold/filmcraft/pull/5848)로 제안함. 프로그램 자체 메모리를 더하는 보정([#5955](https://github.com/storytold/filmcraft/pull/5955))은 실측해 보니 이중 계산이라 닫았습니다 | 실측이 더 모이면 여유분을 정해 제안 |
-| **여러 영상을 한 번에: 파일마다 대본** — 시퀀스에 올린 영상마다 따로 대본을 만들고, 원하면 끝나는 대로 txt·docx·hwpx로 바로 내보내기(파일 이름 규칙·폴더 지정). 앞 영상이 끝나면 바로 저장해서 뒤에서 문제가 생겨도 앞의 대본은 남습니다 | 사용 중 | [#5372](https://github.com/storytold/filmcraft/pull/5372) 합쳐진 뒤 |
+| **여러 영상을 한 번에: 파일마다 대본** — 시퀀스에 올린 영상마다 따로 대본을 만들고, 원하면 끝나는 대로 txt·docx·hwpx로 바로 내보내기(파일 이름 규칙·폴더 지정). 앞 영상이 끝나면 바로 저장해서 뒤에서 문제가 생겨도 앞의 대본은 남습니다 | 사용 중 | 대본 내보내기가 [#5957](https://github.com/storytold/filmcraft/pull/5957)로 합쳐져 정리해 제안할 차례 |
+| **쉼을 지운 클립을 한 클립처럼 보기** — 쉼 지우기로 잘린 조각들을 타임라인에서 이름 하나·테두리 하나로 묶어 보여 주고(잘린 자리는 아래에 짧은 눈금), Shift를 누르는 동안은 조각을 따로 봅니다. '쉼 되살리기'로 지운 쉼을 다시 살려 원래 한 클립으로 되돌립니다 | 사용 중 (12/14) | 원작에 같은 기능이나 PR이 없는 것을 확인했습니다. 써 보고 쓸 만하면 제안합니다 |
 | **대본에 영상 파일 이름 표시** — 여러 영상을 한 시퀀스에서 받아쓰면 영상이 바뀌는 곳마다 파일 이름으로 구분 | 사용 중 | — |
 
-<sub>Work in progress, already used in my own build but waiting on other upstream work: speaker labelling from voice frequency features (pitch, formants, voice band, 5.1 centre channel), local transcript translation with English pivot (optional online services, or paste back any translation), original + translation side by side growing into bilingual / .smi / embedded subtitles, vocabulary hints, a 99-language picker, speaker count and names, a long-recording mode dialog (now proposed as #5954), drag auto-scroll in the transcript. **Vote with 👍 for the ones you'd use in [this discussion](https://github.com/teabacksan/teabacksan/discussions/1); it helps me make the case upstream.**</sub>
+<sub>Work in progress, already used in my own build but waiting on other upstream work: speaker labelling from voice frequency features (pitch, formants, voice band, 5.1 centre channel), local transcript translation with English pivot (optional online services, or paste back any translation), original + translation side by side growing into bilingual / .smi / embedded subtitles, vocabulary hints, a 99-language picker, speaker count and names, a long-recording mode dialog (now proposed as #5954), drag auto-scroll in the transcript, and a one-clip view of the pieces Remove Pauses leaves on the Timeline (with Restore Pauses to make them whole again). **Vote with 👍 for the ones you'd use in [this discussion](https://github.com/teabacksan/teabacksan/discussions/1); it helps me make the case upstream.**</sub>
 
 ## 🗺️ 앞으로의 계획
 
